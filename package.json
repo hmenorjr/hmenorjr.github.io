@@ -14,9 +14,9 @@
     "@astrojs/sitemap": "^3.4.0",
     "@fontsource-variable/roboto": "^5.2.5",
     "@fontsource-variable/space-grotesk": "^5.2.7",
-    "@tailwindcss/vite": "^4.1.7",
+    "@tailwindcss/vite": "^4.3.5",
     "astro": "^5.8.0",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "tailwindcss": "^4.1.7"
   },
   "devDependencies": {
