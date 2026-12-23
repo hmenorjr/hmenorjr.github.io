@@ -126,7 +126,4 @@ The question was never "which tool is better." It was:
 
 If the answer is "I want to be the product team" and you're not air-gapped, the math works out. The $35k/year you save isn't the point. The 11 hours a month you buy back is.
 
----
-
-*Based on the comparison, cost analysis, risk framing, and decision criteria developed in this conversation. No fictional characters. No invented migration stories. Just the substance.*
 
