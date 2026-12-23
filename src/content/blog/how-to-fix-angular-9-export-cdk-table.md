@@ -3,7 +3,6 @@ title: 'How to Fix Angular 9 Export CDK_Table'
 description: 'I was containerizing the front-end of a web application that was built in Angular 9 with Bootstrap and Angular Material. It was working on my local terminal. However, when I containerized it, several warnings and this error occurs.'
 pubDate: '2020-05-19'
 heroImage: '../../images/blog-export-cdk-table-error.webp'
-featured: true
 ---
 
 I was containerizing the front-end of a web application that was built in Angular 9 with Bootstrap and Angular Material. It was working on my local terminal. However, when I containerized it, several warnings and this error occurs.
