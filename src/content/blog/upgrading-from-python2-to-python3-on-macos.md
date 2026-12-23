@@ -3,7 +3,6 @@ title: 'Upgrading from Python2 to Python3 on MacOS'
 description: 'Like most developers using MacOS, we use Homebrew to install and update software/casks. As of this writing, I was having challenges updating Python2 to Python3. Wrote here how I fixed it.'
 pubDate: '2020-06-05'
 heroImage: '../../images/blog-python-upgrade.webp'
-featured: true
 ---
 
 Like most developers using MacOS, we use Homebrew to install and update software/casks. As of this writing, I was having challenges updating Python2 to Python3. Here's how I fixed it.
